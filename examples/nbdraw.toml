@@ -1,0 +1,22 @@
+[client]
+base_url = "https://grsaiapi.com"
+api_key = "sk-YOUR_API_KEY"
+timeout = 60.0
+connect_timeout = 5.0
+retries = 3
+backoff_base = 1.0
+backoff_cap = 8.0
+
+[draw]
+model = "nano-banana-pro-vip"
+aspect_ratio = "16:9"
+image_size = "2K"
+web_hook = "-1"
+
+[draw.extra]
+# seed = 123
+
+[poll]
+interval = 5.0
+max_wait = 300.0
+heartbeat = 15.0
