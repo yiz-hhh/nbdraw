@@ -132,20 +132,6 @@ python -m build
 - CI: lint + tests + package build
 - Release: push tag `v*` to trigger PyPI publish via GitHub Actions Trusted Publisher
 
-## Migration Notes / 迁移说明
-
-- Keep old options unchanged where possible.
-- Recommended config:
-
-```bash
-cp examples/nbdraw.toml ./nbdraw.toml
-```
-
-- New options:
-  - `--output-dir`
-  - `--no-download`
-  - `--json`
-
 ## License
 
 MIT
